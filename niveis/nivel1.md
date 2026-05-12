@@ -1,4 +1,4 @@
-[Voltar README](./README.md)
+[Voltar README](../README.md)
 
 # Nível 1: Conhecendo a Empresa
 

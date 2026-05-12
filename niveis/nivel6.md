@@ -1,4 +1,4 @@
-[Voltar README](./README.md)
+[Voltar README](../README.md)
 
 # Nível 6: Operações de Atualização
 
@@ -84,14 +84,17 @@ WHERE departamento_id = (SELECT departamento_id FROM departamentos WHERE departa
 ```sql
 INSERT INTO cargos(cargo_nome, min_salario, max_salario)
 VALUES ('Senior Web Developer', 5000, 15000);
+
+UPDATE funcionarios
+SET cargo_id = (SELECT cargo_id FROM cargos WHERE cargo_nome = 'Senior Web Developer'), salario = 5000
+WHERE funcionario_id = 104;
 ```
 
 **6.5** Adicione um novo suprimento ao escritório "Wayne Offices": 15 unidades de "Headsets" com preço unitário de $150 cada.
 
 ```sql
-UPDATE funcionarios
-SET cargo_id = (SELECT cargo_id FROM cargos WHERE cargo_nome = 'Senior Web Developer'), salario = 5000
-WHERE funcionario_id = 104;
+INSERT INTO suprimentos(suprimento_nome, quantidade_comprada, custo, escritorio_id)
+VALUES('Headsets', 15, 150, (SELECT escritorio_id FROM escritorios WHERE escritorio_nome = 'Wayne Offices'));
 ```
 
 **6.6** Todos os funcionários contratados antes de 1990 estão aposentando. Remova-os do banco de dados (CUIDADO: execute um **SELECT** antes para ver quantos serão afetados!).
