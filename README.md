@@ -39,5 +39,11 @@ A empresa está crescendo e mudanças precisam acontecer!
 
 [Respostas nível 8](./niveis/nivel8.md)
 
+## Nível 9: Desafios Ninja
+[Respostas nível 9](./niveis/nivel9.md)
+
+## Nível 10: Casos Práticos e Simulações
+[Respostas nível 10](./niveis/nivel10.md)
+
 ### Enunciado da atividade
 [Acessar enunciado](https://github.com/gabaugusto/sample-databases/tree/main/Tabelas/8_MOMENTO)
